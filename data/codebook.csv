@@ -1,0 +1,32 @@
+file,variable,label,codes
+household_dirty.csv,hh_id,Household identifier,
+household_dirty.csv,ea_id,Enumeration area identifier,
+household_dirty.csv,region_code,Region code,
+household_dirty.csv,region,Region name,
+household_dirty.csv,district_code,District code,
+household_dirty.csv,district,District name,
+household_dirty.csv,urban,Urban or rural residence,1 = Urban; 2 = Rural
+household_dirty.csv,hh_size,Number of usual household members,
+household_dirty.csv,interview_date,Date of interview,
+household_dirty.csv,interviewer_id,Interviewer identifier,
+household_dirty.csv,water_source,Main source of drinking water,1 = Piped into dwelling or yard; 2 = Public tap; 3 = Protected well; 4 = Unprotected well; 5 = Surface water
+household_dirty.csv,toilet,Type of toilet facility,1 = Flush; 2 = Improved pit latrine; 3 = Unimproved pit latrine; 4 = No facility
+household_dirty.csv,electricity,Household has electricity,1 = Yes; 2 = No
+household_dirty.csv,roof,Main roof material,1 = Metal sheets; 2 = Concrete; 3 = Thatch
+household_dirty.csv,owns_phone,Any member owns a mobile phone,1 = Yes; 2 = No
+household_dirty.csv,weight,Household sampling weight,
+roster_dirty.csv,hh_id,Household identifier,
+roster_dirty.csv,pid,Person number in household,
+roster_dirty.csv,relationship,Relationship to household head,1 = Head; 2 = Spouse; 3 = Son/daughter; 4 = Other relative; 5 = Non-relative
+roster_dirty.csv,sex,Sex,1 = Male; 2 = Female
+roster_dirty.csv,age,Age in completed years,
+roster_dirty.csv,marital,Marital status (asked if age 12+),1 = Never married; 2 = Married; 3 = Widowed; 4 = Divorced/separated
+roster_dirty.csv,attends_school,Currently attends school (asked if age 3+),1 = Yes; 2 = No
+roster_dirty.csv,educ_level,Highest education level (asked if age 3+),0 = None; 1 = Primary; 2 = Secondary; 3 = Tertiary
+roster_dirty.csv,employed,Worked in the last 7 days (asked if age 15+),1 = Yes; 2 = No
+consumption_dirty.csv,hh_id,Household identifier,
+consumption_dirty.csv,item_code,Item code,
+consumption_dirty.csv,item_name,Item name,
+consumption_dirty.csv,category,food or nonfood,
+consumption_dirty.csv,recall_days,Recall period in days,
+consumption_dirty.csv,amount,"Amount spent in the recall period, local currency",
