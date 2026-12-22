@@ -91,5 +91,8 @@ Correct results are scored on two things: how many errors you found **in each ty
 - Keep the note that the data are synthetic.
 - Say where you used AI tools, and be ready to explain every line of code.
 
----
-Created by Lamin L. Dibba, Data Lab Global.
+## Licence
+
+© 2026 Lamin L. Dibba, Data Lab Global. Free to use and adapt with credit, but not for commercial purposes, under [CC BY-NC 4.0](LICENSE.md). Keep the licence file and the credit in your copy. The work you add is your own.
+
+Questions: [datalabglobal2023@gmail.com](mailto:datalabglobal2023@gmail.com)
